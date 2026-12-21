@@ -1,0 +1,25 @@
+name: Bug
+description: Something is broken
+title: "bug: "
+type: Bug
+body:
+  - type: textarea
+    id: found
+    attributes:
+      label: I found
+      description: One or two sentences. No secrets, no real people's details.
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What I expected
+  - type: input
+    id: happened
+    attributes:
+      label: What happened
+  - type: textarea
+    id: question
+    attributes:
+      label: "@person and question"
+      description: Only if I need someone to answer.
